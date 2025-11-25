@@ -26,7 +26,7 @@ export default function HomePage() {
           <Sidebar open={sidebarOpen} onOpenChange={setSidebarOpen} />
 
           <main className="flex flex-1 justify-center px-4 py-6">
-            <div className="flex w-full max-w-6xl flex-col gap-4 rounded-2xl border border-border bg-background p-5">
+            <div className="flex w-full xl:max-w-6xl max-xl:max-w-[90vw] flex-col gap-4 rounded-2xl border border-border bg-background p-5">
               {/* Page header inside card */}
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>

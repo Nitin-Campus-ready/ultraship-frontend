@@ -1,5 +1,4 @@
-"use client";
-
+// app/_lib/queries.ts
 import { gql } from "@apollo/client";
 
 export const EMPLOYEES_QUERY = gql`
@@ -8,16 +7,15 @@ export const EMPLOYEES_QUERY = gql`
     $pageSize: Int
     $sortBy: EmployeeSortField
     $sortDirection: SortDirection
+    $filter: EmployeeFilterInput
   ) {
     employees(
       page: $page
       pageSize: $pageSize
       sortBy: $sortBy
       sortDirection: $sortDirection
+      filter: $filter
     ) {
-      totalCount
-      page
-      pageSize
       items {
         id
         name
@@ -32,6 +30,9 @@ export const EMPLOYEES_QUERY = gql`
         location
         salary
       }
+      totalCount
+      page
+      pageSize
     }
   }
 `;
